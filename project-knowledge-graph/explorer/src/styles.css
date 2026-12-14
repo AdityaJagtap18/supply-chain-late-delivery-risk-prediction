@@ -1,0 +1,80 @@
+:root {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --border: #d9dee6;
+  --text: #1a2230;
+  --text-muted: #5b6678;
+  --accent: #1263d6;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; background: var(--bg); color: var(--text); }
+.app { display: flex; flex-direction: column; height: 100vh; }
+.topbar {
+  display: flex; align-items: center; gap: 16px; padding: 10px 16px;
+  background: var(--surface); border-bottom: 1px solid var(--border); flex-wrap: wrap;
+}
+.topbar h1 { font-size: 15px; margin: 0; font-weight: 700; }
+.topbar .meta { font-size: 12px; color: var(--text-muted); }
+.topbar input[type="search"] {
+  flex: 1; min-width: 200px; max-width: 420px; padding: 6px 10px;
+  border: 1px solid var(--border); border-radius: 6px; font-size: 13px;
+}
+.topbar button {
+  border: 1px solid var(--border); background: var(--surface); border-radius: 6px;
+  padding: 6px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.topbar button:hover { border-color: var(--accent); color: var(--accent); }
+.body { flex: 1; display: flex; min-height: 0; }
+.sidebar-left {
+  width: 230px; background: var(--surface); border-right: 1px solid var(--border);
+  overflow-y: auto; padding: 10px; font-size: 13px; flex-shrink: 0;
+}
+.sidebar-right {
+  width: 320px; background: var(--surface); border-left: 1px solid var(--border);
+  overflow-y: auto; padding: 14px; font-size: 13px; flex-shrink: 0;
+}
+.canvas-wrap { flex: 1; position: relative; min-width: 0; }
+#cy { position: absolute; inset: 0; }
+.section-title {
+  font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted);
+  margin: 14px 0 6px; font-weight: 700;
+}
+.section-title:first-child { margin-top: 0; }
+.nav-item {
+  display: flex; justify-content: space-between; padding: 5px 8px; border-radius: 5px;
+  cursor: pointer; margin-bottom: 1px;
+}
+.nav-item:hover { background: var(--bg); }
+.nav-item.active { background: #e7f0fd; color: var(--accent); font-weight: 600; }
+.nav-item .count { color: var(--text-muted); font-size: 11px; }
+.badge {
+  display: inline-block; padding: 1px 7px; border-radius: 10px; font-size: 10px;
+  font-weight: 700; letter-spacing: 0.02em;
+}
+.badge.IMPLEMENTED { background: #dff3e3; color: #1c7a35; }
+.badge.PARTIALLY_IMPLEMENTED { background: #fdf0d5; color: #a3660a; }
+.badge.PLANNED { background: #e6e9f0; color: #4a5468; }
+.badge.UNTESTED { background: #fde8e8; color: #b23b3b; }
+.badge.LEGACY { background: #ece6f2; color: #6d4aa8; }
+.badge.DEPRECATED { background: #f0f0f0; color: #777; }
+.badge.UNVERIFIED { background: #fff2cc; color: #8a6d00; }
+.kv { margin: 10px 0; }
+.kv .k { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 2px; }
+.kv .v { font-size: 13px; }
+.kv code { background: var(--bg); padding: 1px 4px; border-radius: 4px; font-size: 12px; }
+.filelist { list-style: none; padding: 0; margin: 2px 0; }
+.filelist li { font-family: Consolas, monospace; font-size: 11px; color: var(--text-muted); margin-bottom: 2px; word-break: break-all; }
+.rel-group { margin-bottom: 8px; }
+.rel-group .rel-type { font-size: 11px; font-weight: 700; color: var(--accent); }
+.rel-link { font-size: 12px; cursor: pointer; color: var(--text); padding: 2px 0; display: block; }
+.rel-link:hover { color: var(--accent); text-decoration: underline; }
+.empty-hint { color: var(--text-muted); font-size: 13px; padding: 20px; text-align: center; }
+.search-results {
+  position: absolute; top: 44px; left: 240px; width: 420px; max-height: 320px; overflow-y: auto;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px; z-index: 20;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+.search-results .item { padding: 8px 12px; cursor: pointer; border-bottom: 1px solid var(--border); font-size: 13px; }
+.search-results .item:hover { background: var(--bg); }
+.search-results .item small { display: block; color: var(--text-muted); font-size: 11px; }
