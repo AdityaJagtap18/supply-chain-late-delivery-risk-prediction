@@ -30,3 +30,8 @@ infra/docker/.env.prod
 
 # --- Misc generated ---
 *.log
+
+# --- Knowledge graph explorer (React/Vite) ---
+project-knowledge-graph/explorer/node_modules/
+project-knowledge-graph/explorer/dist/
+project-knowledge-graph/explorer/*.tsbuildinfo

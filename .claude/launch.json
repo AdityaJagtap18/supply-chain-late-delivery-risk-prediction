@@ -2,10 +2,10 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "frontend",
+      "name": "knowledge-graph-explorer",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "serve", "--prefix", "src/frontend"],
-      "port": 4200
+      "runtimeArgs": ["--prefix", "project-knowledge-graph/explorer", "run", "dev", "--", "--port", "5183"],
+      "port": 5183
     }
   ]
 }

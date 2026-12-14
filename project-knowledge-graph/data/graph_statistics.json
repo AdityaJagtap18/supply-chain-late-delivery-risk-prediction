@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0.0",
+  "total_nodes": 140,
+  "total_edges": 276,
+  "nodes_by_type": {
+    "Algorithm": 1,
+    "AuthenticationProvider": 1,
+    "BackgroundJob": 1,
+    "CIWorkflow": 1,
+    "Cache": 1,
+    "Class": 6,
+    "Component": 22,
+    "Container": 3,
+    "Controller": 6,
+    "Database": 1,
+    "Dataset": 1,
+    "Deployment": 3,
+    "DesignDecision": 7,
+    "Entity": 7,
+    "Evaluator": 1,
+    "FailureScenario": 3,
+    "File": 2,
+    "Function": 1,
+    "Guard": 1,
+    "InterviewTopic": 8,
+    "Limitation": 4,
+    "MLModel": 1,
+    "Middleware": 2,
+    "Module": 5,
+    "Project": 1,
+    "Repository": 7,
+    "Requirement": 4,
+    "ScoringEngine": 1,
+    "SecurityControl": 5,
+    "Service": 6,
+    "Subsystem": 1,
+    "Table": 7,
+    "TechnicalDebt": 1,
+    "Technology": 6,
+    "Test": 11,
+    "TradeOff": 1
+  },
+  "nodes_by_category": {
+    "ai-ml": 4,
+    "architecture": 52,
+    "data": 19,
+    "engineering": 50,
+    "infrastructure": 8,
+    "project": 7
+  },
+  "edges_by_relationship": {
+    "CALLS": 1,
+    "COMMUNICATES_WITH": 7,
+    "CONFIGURED_BY": 7,
+    "CONSUMES": 1,
+    "CONTAINS": 96,
+    "DEPENDS_ON": 21,
+    "HANDLES_FAILURE": 3,
+    "HAS_LIMITATION": 5,
+    "HAS_TRADEOFF": 1,
+    "IMPLEMENTED_IN": 5,
+    "IMPLEMENTS": 11,
+    "JUSTIFIED_BY": 10,
+    "PRODUCES": 6,
+    "PROTECTED_BY": 4,
+    "READS_FROM": 11,
+    "RELATED_TO": 37,
+    "STORES_IN": 7,
+    "TESTED_BY": 11,
+    "TRIGGERS": 11,
+    "USES": 20,
+    "WRITES_TO": 1
+  },
+  "nodes_by_implementation_status": {
+    "IMPLEMENTED": 133,
+    "PARTIALLY_IMPLEMENTED": 4,
+    "UNTESTED": 2,
+    "UNVERIFIED": 1
+  },
+  "implemented_vs_planned": {
+    "implemented": 133,
+    "partially_implemented": 4,
+    "planned": 0,
+    "untested": 2,
+    "legacy": 0,
+    "deprecated": 0,
+    "unverified": 1
+  },
+  "unverified_nodes": [
+    "deployment.vps-hostinger"
+  ],
+  "disconnected_nodes": [],
+  "most_connected_nodes": [
+    {
+      "id": "module.backend",
+      "degree": 41
+    },
+    {
+      "id": "module.frontend",
+      "degree": 36
+    },
+    {
+      "id": "ciworkflow.github-actions-deploy",
+      "degree": 19
+    },
+    {
+      "id": "service.batch-scoring-service",
+      "degree": 16
+    },
+    {
+      "id": "middleware.security-config",
+      "degree": 14
+    },
+    {
+      "id": "module.database",
+      "degree": 12
+    },
+    {
+      "id": "module.ml-service",
+      "degree": 11
+    },
+    {
+      "id": "module.infra",
+      "degree": 10
+    },
+    {
+      "id": "service.frontend-order-service",
+      "degree": 9
+    },
+    {
+      "id": "subsystem.training-pipeline",
+      "degree": 8
+    },
+    {
+      "id": "controller.order-controller",
+      "degree": 8
+    },
+    {
+      "id": "service.order-service",
+      "degree": 8
+    },
+    {
+      "id": "project.supply-chain-optimization",
+      "degree": 7
+    },
+    {
+      "id": "service.ml-inference-api",
+      "degree": 7
+    },
+    {
+      "id": "backgroundjob.train-model-script",
+      "degree": 7
+    }
+  ],
+  "potential_two_node_cycles": [],
+  "average_node_confidence": null
+}
